@@ -57,7 +57,11 @@
 
 ## 编辑表盘
 
-[下载亮屏＋息屏的可编辑工程](Wisp_Watchface_Source.zip)。源码包内有原始 PNG、布局 JSON、打包入口和重建说明，按说明可以重建出与成品逐字节一致的 .face。打包器来自 [band10-toolkit（MIT）](https://github.com/utsabfdahal/band10-toolkit)，没有打包厂商固件或系统模块。只想用表盘的话，下载上表的 .face 即可。
+[下载亮屏＋息屏的可编辑工程](Wisp_Watchface_Source.zip)。源码包内有可编辑 PNG、布局 JSON、打包入口和重建说明。
+
+**源码更新：** 修正了亮屏动画各帧和表盘缩略图中猫咪边缘的青绿色斑块。息屏素材、时间与电量显示、布局和动画时序未改动。本次只更新源码；上表的 `.face` 和原有预览仍是上一版。按新版源码重建可得到修正版，已完成离线检查，尚未在手环上验证。
+
+打包器来自 [band10-toolkit（MIT）](https://github.com/utsabfdahal/band10-toolkit)，没有打包厂商固件或系统模块。只想用表盘的话，下载上表的 .face 即可。
 
 ## 版本边界
 
