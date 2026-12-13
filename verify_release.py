@@ -13,9 +13,13 @@ for line in (p / "SHA256SUMS.txt").read_text(encoding="utf8").splitlines():
     assert hashlib.sha256((p / name).read_bytes()).hexdigest() == digest, name
 
 face = (p / "Wisp_9Pro_AOD.face").read_bytes()
-assert len(face) == 258_897
+assert len(face) == 257_954
+assert face[0x28:].split(b"\0", 1)[0] == b"167259314"
 assert face[:4] == bytes.fromhex("5aa53412")
 assert face[0x68:0x68 + 60].split(b"\0", 1)[0] == b"Wisp"
+with zipfile.ZipFile(p / "Wisp_Watchface_Source.zip") as z:
+    assert z.testzip() is None
+    assert hashlib.sha256(z.read("s1/normal/assets/Wisp_Base_Front_Pose.png")).hexdigest() == "2be661c8b27c4b5daa990c9ca608117856dc0a4818d69c5ae9b77585a4c37d91"
 assert (p / "Wisp_Pixel_SC.ttf").read_bytes()[:4] == bytes.fromhex("00010000")
 
 with zipfile.ZipFile(p / "Wisp_Font.zip") as z:
@@ -36,4 +40,4 @@ with zipfile.ZipFile(p / "Wisp_Icons.zip") as z:
         allowed = {"desktop": {(100, 100)}, "control": {(64, 64), (48, 48)},
                    "settings": {(64, 64)}, "system": {(48, 48), (64, 56)}}
         assert (w, h) in allowed[f.parts[0]], (f, w, h)
-print("OK: face header and display name, checksums, TTF + OFL, 77 unique PNGs and group sizes.")
+print("OK: S1 face size, ID, display name, source master and checksums, TTF + OFL, 77 unique PNGs and group sizes.")

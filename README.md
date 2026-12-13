@@ -2,7 +2,7 @@
 
 一只住在手环里的像素小猫。亮屏时，Wisp 会呼吸、眨眼，轮廓上的小像素轻轻飘起；打开息屏显示后，它在原来的位置趴下睡觉。亮屏与息屏在同一个表盘文件里。
 
-![Wisp 的亮屏与息屏：左边是有粒子的原亮屏，右边是原比例的小猫睡姿](Wisp_AOD_Preview.png)
+![Wisp 的亮屏与息屏：左边是有粒子的 S1 亮屏，右边是原比例的小猫睡姿](Wisp_AOD_Preview.png)
 
 [看亮屏、息屏和唤醒的切换动图](Wisp_AOD_Transition.gif) · [看配套字体和图标预览](Wisp_Theme_Preview.png) · [兼容性与验收说明](COMPATIBILITY.md)
 
@@ -10,7 +10,7 @@
 
 | 想要什么 | 下载 | 说明 |
 | --- | --- | --- |
-| 完整动态表盘 | [Wisp_9Pro_AOD.face](Wisp_9Pro_AOD.face) | 亮屏和息屏合在这一份。GitHub 文件页使用 **Download raw file** 下载原始文件。 |
+| 完整动态表盘 · S1 | [Wisp_9Pro_AOD.face](Wisp_9Pro_AOD.face) | 亮屏和息屏合在这一份。GitHub 文件页使用 **Download raw file** 下载原始文件。 |
 | Wisp 像素字体 | [Wisp_Font.zip](Wisp_Font.zip) · [单独 TTF](Wisp_Pixel_SC.ttf) | ZIP 内有 Wisp Pixel SC 字体、完整授权和作者归属。 |
 | 系统图标配套素材 | [Wisp_Icons.zip](Wisp_Icons.zip) | 77 张透明 PNG，按桌面、控制中心、设置、系统应用分类。保留文件原名，不要改名或留下系统自动追加的括号编号。 |
 
@@ -57,9 +57,9 @@
 
 ## 编辑表盘
 
-[下载亮屏＋息屏的可编辑工程](Wisp_Watchface_Source.zip)。源码包内有可编辑 PNG、布局 JSON、打包入口和重建说明。
+[下载亮屏＋息屏的可编辑工程](Wisp_Watchface_Source.zip)。源码包内有 S1 可编辑母稿、渲染代码、表盘布局、粒子生成规则与重建说明。按照说明可重建出与上表 `.face` 逐字节一致的文件，构建输出名是 `Wisp_9Pro_S1.face`。
 
-**源码更新：** 修正了亮屏动画各帧和表盘缩略图中猫咪边缘的青绿色斑块。息屏素材、时间与电量显示、布局和动画时序未改动。本次只更新源码；上表的 `.face` 和原有预览仍是上一版。按新版源码重建可得到修正版，已完成离线检查，尚未在手环上验证。
+**S1 更新：** 用校正后的母稿从头重建 18 帧亮屏与选表缩略图，修正猫边缘的青绿色斑块。保留原造型、呼吸、眨眼、粒子轨迹、读数和息屏。下载文件、同尺寸预览和可编辑源码都对应 S1。旧版可在 Git 历史中找到，不再作为新版的构建输入。
 
 打包器来自 [band10-toolkit（MIT）](https://github.com/utsabfdahal/band10-toolkit)，没有打包厂商固件或系统模块。只想用表盘的话，下载上表的 .face 即可。
 
