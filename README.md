@@ -10,7 +10,7 @@
 
 - **[夜窗正式版 .face](https://github.com/SSTWRTG/Wisp-9Pro/raw/refs/heads/main/Wisp_9Pro_Night_Window.face)**：亮屏与息屏合在一份。AstroBox 中显示 **Wisp Night Window**。
 - [可编辑源文件](Wisp_9Pro_Night_Window_Source.zip)：120 张像素帧、亮屏与息屏布局、原生数据绑定、构建与复核说明。
-- [配套字体](Wisp_Font.zip) · [单独 TTF](Wisp_Pixel_SC.ttf) · [77 枚图标](Wisp_Icons.zip) · [配套预览](Wisp_Theme_Preview.png)。
+- [夜窗配套字体](Wisp_Font.zip) · [单独 TTF](Wisp_Pixel_SC.ttf) · [77 枚图标](Wisp_Icons.zip) · [配套预览](Wisp_Theme_Preview.png)。
 - [旧 S1 表盘](Wisp_9Pro_AOD.face) 与 [S1 源码](Wisp_Watchface_Source.zip) 保留在仓库。
 
 面向 **小米手环 9 Pro（336 × 480）**。用 AstroBox 导入原始 .face，在手环选择它并开启息屏显示即可查看睡猫。不需要 Chaos，不涉及刷机或系统文件。
@@ -21,9 +21,9 @@
 
 ## 字体样张
 
-![Wisp Pixel SC 的中文、数字、英文样张](Wisp_Font_Preview.png)
+![Wisp Night Window Pixel SC 的数字、爱心爪印冒号与中英文字样](Wisp_Font_Preview.png)
 
-中文及大部分字形保留 [Z Labs RoundPix 12px SC](https://github.com/Astro-2539/ZLabs-RoundPix-12px) 原样。Wisp 改作只替换了 0–9、冒号、小数点和百分号，共 13 个字形。[下载 TTF](Wisp_Pixel_SC.ttf) · [字体授权](OFL.txt) · [原作者、原字库版本与修改详情](FONT-ATTRIBUTION.md)。
+配套 TTF **Wisp Night Window Pixel SC** 沿用 [Z Labs RoundPix 12px SC](https://github.com/Astro-2539/ZLabs-RoundPix-12px) 的中文字库，数字 0–9 和爱心＋爪印冒号与夜窗亮屏字形一致。小号 0 可在支持 OpenType 样式集 01 的软件中启用。[下载 TTF](Wisp_Pixel_SC.ttf) · [字体授权](OFL.txt) · [原作者、原字库与修改详情](FONT-ATTRIBUTION.md)。
 
 ## 77 枚配套图标
 
