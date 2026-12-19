@@ -1,0 +1,34 @@
+{
+  "item": {
+    "id": "979883840100",
+    "restype": "watchface",
+    "name": "Wisp · 夜窗",
+    "description": "一只住在窗边的原创像素小猫。亮屏有 80 ms 动画和漂浮粒子，窗景按本地时间在日出、白天、日落和星夜间切换；天气同步后在窗内显示云、雨或雪。息屏是静态睡猫和像素 Zzz，保留时分、日期、步数和电量。支持 12／24 小时制，仅适配小米手环 9 Pro。免费开源，无需安装字体、插件或其他组件。",
+    "preview": [
+      "astrobox/preview-bright.png",
+      "astrobox/preview-aod.png"
+    ],
+    "icon": "astrobox/icon.png",
+    "cover": "astrobox/cover.png",
+    "author": [
+      {
+        "name": "SST_WRTG",
+        "bindABAccount": false
+      }
+    ]
+  },
+  "links": [
+    {
+      "icon": "github-logo",
+      "title": "源码与兼容性说明",
+      "url": "https://github.com/SSTWRTG/Wisp-9Pro"
+    }
+  ],
+  "downloads": {
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "Wisp_9Pro_Night_Window.face"
+    }
+  },
+  "ext": {}
+}
