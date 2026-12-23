@@ -2,7 +2,7 @@
   "item": {
     "id": "979888975957",
     "restype": "watchface",
-    "name": "Wisp Night Nindows",
+    "name": "Wisp Night Windows",
     "description": "Wisp · 夜窗是一款为小米手环 9 Pro 设计的原创像素动画表盘。\n\n亮屏时，小猫会呼吸、眨眼，身旁伴有像素粒子；窗景随本地时间在日出、白天、日落与星夜之间切换，并支持天气变化。息屏时，小猫会安静地趴下睡觉。\n\n支持 12/24 小时制，显示日期、星期、步数及电量。表盘免费开源，仅适配小米手环 9 Pro。",
     "preview": [
       "media/1000083560.png",
