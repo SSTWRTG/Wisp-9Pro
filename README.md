@@ -6,18 +6,22 @@
 
 [看新版 80 ms 动图](Wisp_Night_Window_80ms.png) · [兼容性与验收说明](COMPATIBILITY.md)
 
-## 下载
+## 下载与安装
 
-- **[夜窗正式版 .face](https://github.com/SSTWRTG/Wisp-9Pro/raw/refs/heads/main/Wisp_9Pro_Night_Window.face)**：亮屏与息屏合在一份。AstroBox 中显示 **Wisp Night Window**。
-- [可编辑源文件](Wisp_9Pro_Night_Window_Source.zip)：120 张像素帧、亮屏与息屏布局、原生数据绑定、构建与复核说明。
-- [夜窗配套字体](Wisp_Font.zip) · [单独 TTF](Wisp_Pixel_SC.ttf) · [77 枚图标](Wisp_Icons.zip) · [配套预览](Wisp_Theme_Preview.png)。
-- [旧 S1 表盘](Wisp_9Pro_AOD.face) 与 [S1 源码](Wisp_Watchface_Source.zip) 保留在仓库。
+**仅适配小米手环 9 Pro（336 × 480）。** 本项目免费开源，不需要刷机或 Chaos。
 
-面向 **小米手环 9 Pro（336 × 480）**。用 AstroBox 导入原始 .face，在手环选择它并开启息屏显示即可查看睡猫。不需要 Chaos，不涉及刷机或系统文件。
+| 下载 | 说明 |
+| --- | --- |
+| **[夜窗正式表盘 · 手动导入](https://github.com/SSTWRTG/Wisp-9Pro/raw/refs/heads/main/Wisp_9Pro_Night_Window.face)** | 直接在 AstroBox 导入原始 `.face` 文件；亮屏与息屏合在一份。 |
+| [可编辑源码 ZIP](Wisp_9Pro_Night_Window_Source.zip) | 120 张像素帧、亮屏与息屏布局、原生数据绑定、构建及复核说明。 |
+| [AstroBox 创作者工具上传包](downloads/Wisp_9Pro_Night_Window.face) | 供 AstroBox 平台分发使用，保留平台生成的资源 ID。 |
+| [兼容性与验收说明](COMPATIBILITY.md) | 实测范围、固件和天气限制。 |
+
+手动导入包与创作者工具上传包的表盘内容一致，但包头及内部 ID 不同。选择一种安装方式即可，不必同时安装两份。创作者工具已上传资源文件，不代表商店审核已通过。
 
 - **亮屏**：120 帧 × 80 ms，一轮 9.6 秒。日期、星期星星、步数爪印和月相电量齐全。
-- **窗景**：05:00–06:30 日出，06:30–17:00 白天，17:00–19:00 日落，其余是星夜。时段使用手环本地时间，与 12/24 小时显示制式独立；两种制式均已通过用户真机试用。天气读手环同步的数据。
-- **息屏**：保留时分、日期、星期、步数和电量。睡猫、托板和像素 Zzz 保持静态，不显示秒数或天气。
+- **窗景**：05:00–06:30 日出，06:30–17:00 白天，17:00–19:00 日落，其余是星夜。时段使用手环本地时间，与 12/24 小时制独立；两种制式均经过用户真机试用。天气取自手环同步数据。
+- **息屏**：开启手环息屏显示即可看到静态睡猫，保留时分、日期、星期、步数和电量，不显示秒数或天气。
 
 ## 表盘模块
 
@@ -42,13 +46,19 @@
 | `Wisp_Icons.zip` | 77 枚配套图标，不属于表盘安装包。 |
 | `COMPATIBILITY.md`、`SHA256SUMS.txt` | 分别记录实测范围和发布文件校验值。 |
 
-## 字体样张
+## 配套素材（可选）
+
+配套字体与图标独立于表盘安装包；只安装表盘不需要它们。
+
+[字体压缩包](Wisp_Font.zip) · [单独 TTF](Wisp_Pixel_SC.ttf) · [77 枚图标](Wisp_Icons.zip) · [配套预览](Wisp_Theme_Preview.png)
+
+### 字体样张
 
 ![Wisp Night Window Pixel SC 的数字、爱心爪印冒号与中英文字样](Wisp_Font_Preview.png)
 
 配套 TTF **Wisp Night Window Pixel SC** 沿用 [Z Labs RoundPix 12px SC](https://github.com/Astro-2539/ZLabs-RoundPix-12px) 的中文字库，数字 0–9 和爱心＋爪印冒号与夜窗亮屏字形一致。小号 0 可在支持 OpenType 样式集 01 的软件中启用。[下载 TTF](Wisp_Pixel_SC.ttf) · [字体授权](OFL.txt) · [原作者、原字库与修改详情](FONT-ATTRIBUTION.md)。
 
-## 77 枚配套图标
+### 77 枚配套图标
 
 点开分类看全图，或[下载原始 PNG 及槽位对照表](Wisp_Icons.zip)。
 
@@ -74,6 +84,20 @@
 <summary>系统应用 · 28 枚</summary>
 
 ![Wisp 系统应用图标预览](Wisp_Icons_System.png)
+
+</details>
+
+## 仓库结构与历史版本
+
+- `manifest_v2.json`、`downloads/`、`media/`：AstroBox 创作者工具管理的发布文件，请勿随意移动或改名。
+- 根目录：保留既有直接下载路径、可编辑源码、授权文件和预览。
+
+<details>
+<summary>历史版本：S1</summary>
+
+[旧 S1 表盘](Wisp_9Pro_AOD.face) · [S1 源码](Wisp_Watchface_Source.zip) · [旧版过渡动图](Wisp_AOD_Transition.gif)
+
+历史版本仅用于查阅或回退，首次安装建议选择上方夜窗正式版。
 
 </details>
 
